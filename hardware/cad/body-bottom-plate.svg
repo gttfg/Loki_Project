@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="345mm" height="290mm" viewBox="0 0 345 290" font-family="Noto Sans CJK KR, Noto Sans KR, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 2L10 5L0 8z" fill="#555"/></marker></defs>
+<rect width="345" height="290" fill="white"/>
+<rect x="4" y="4" width="337" height="282" fill="none" stroke="#333" stroke-width="0.4"/>
+<text x="10.00" y="14.00" font-size="6" text-anchor="start" fill="#222" font-weight="bold">로키 몸통 아래판 (Bottom plate)</text>
+<text x="10.00" y="21.00" font-size="3.2" text-anchor="start" fill="#555" font-weight="normal">보조 회전축 · 배터리 · 6V 레귤레이터</text>
+<line x1="38.0" y1="138.0" x2="262.0" y2="138.0" stroke="#aaa" stroke-width="0.15" stroke-dasharray="4 1 1 1"/>
+<line x1="150.0" y1="30.0" x2="150.0" y2="246.0" stroke="#aaa" stroke-width="0.15" stroke-dasharray="4 1 1 1"/>
+<polygon points="132.50,212.50 167.50,212.50 167.50,107.50 132.50,107.50" fill="none" stroke="#888" stroke-width="0.2" stroke-dasharray="1.5 1"/>
+<text x="150.00" y="161.00" font-size="2.4" text-anchor="middle" fill="#777" font-weight="normal">2S 리포 배터리 (105×35)</text>
+<polygon points="126.00,107.00 174.00,107.00 174.00,69.00 126.00,69.00" fill="none" stroke="#888" stroke-width="0.2" stroke-dasharray="1.5 1"/>
+<text x="150.00" y="89.00" font-size="2.4" text-anchor="middle" fill="#777" font-weight="normal">6V 20A 레귤레이터</text>
+<polygon points="115.00,58.00 185.00,58.00 188.20,62.48 224.00,36.91 242.60,62.95 206.80,88.52 210.00,93.00 210.00,107.00 254.00,107.00 254.00,139.00 210.00,139.00 210.00,183.00 206.80,187.48 242.60,213.05 224.00,239.09 188.20,213.52 185.00,218.00 115.00,218.00 111.80,213.52 76.00,239.09 57.40,213.05 93.20,187.48 90.00,183.00 90.00,139.00 46.00,139.00 46.00,107.00 90.00,107.00 90.00,93.00 93.20,88.52 57.40,62.95 76.00,36.91 111.80,62.48" fill="none" stroke="#111" stroke-width="0.5"/>
+<polygon points="172.25,201.00 175.75,201.00 175.75,179.00 172.25,179.00" fill="none" stroke="#d35400" stroke-width="0.35"/>
+<polygon points="172.25,151.00 175.75,151.00 175.75,129.00 172.25,129.00" fill="none" stroke="#d35400" stroke-width="0.35"/>
+<polygon points="124.25,201.00 127.75,201.00 127.75,179.00 124.25,179.00" fill="none" stroke="#d35400" stroke-width="0.35"/>
+<polygon points="124.25,151.00 127.75,151.00 127.75,129.00 124.25,129.00" fill="none" stroke="#d35400" stroke-width="0.35"/>
+<circle cx="216.22" cy="62.13" r="4.00" fill="none" stroke="#c0392b" stroke-width="0.3"/>
+<circle cx="233.00" cy="123.00" r="4.00" fill="none" stroke="#c0392b" stroke-width="0.3"/>
+<circle cx="216.22" cy="213.87" r="4.00" fill="none" stroke="#c0392b" stroke-width="0.3"/>
+<circle cx="83.78" cy="213.87" r="4.00" fill="none" stroke="#c0392b" stroke-width="0.3"/>
+<circle cx="67.00" cy="123.00" r="4.00" fill="none" stroke="#c0392b" stroke-width="0.3"/>
+<circle cx="83.78" cy="62.13" r="4.00" fill="none" stroke="#c0392b" stroke-width="0.3"/>
+<circle cx="192.00" cy="110.00" r="1.60" fill="none" stroke="#1f5fbf" stroke-width="0.3"/>
+<circle cx="108.00" cy="110.00" r="1.60" fill="none" stroke="#1f5fbf" stroke-width="0.3"/>
+<circle cx="192.00" cy="166.00" r="1.60" fill="none" stroke="#1f5fbf" stroke-width="0.3"/>
+<circle cx="108.00" cy="166.00" r="1.60" fill="none" stroke="#1f5fbf" stroke-width="0.3"/>
+<circle cx="175.00" cy="208.00" r="1.60" fill="none" stroke="#1f5fbf" stroke-width="0.3"/>
+<circle cx="125.00" cy="208.00" r="1.60" fill="none" stroke="#1f5fbf" stroke-width="0.3"/>
+<circle cx="172.00" cy="66.00" r="1.60" fill="none" stroke="#1f5fbf" stroke-width="0.3"/>
+<circle cx="128.00" cy="66.00" r="1.60" fill="none" stroke="#1f5fbf" stroke-width="0.3"/>
+<circle cx="170.00" cy="103.00" r="1.60" fill="none" stroke="#1e8449" stroke-width="0.3"/>
+<circle cx="170.00" cy="73.00" r="1.60" fill="none" stroke="#1e8449" stroke-width="0.3"/>
+<circle cx="130.00" cy="103.00" r="1.60" fill="none" stroke="#1e8449" stroke-width="0.3"/>
+<circle cx="130.00" cy="73.00" r="1.60" fill="none" stroke="#1e8449" stroke-width="0.3"/>
+<path d="M213.72 62.13h5M216.22 59.63v5" stroke="#c0392b" stroke-width="0.2"/>
+<path d="M230.50 123.00h5M233.00 120.50v5" stroke="#c0392b" stroke-width="0.2"/>
+<path d="M213.72 213.87h5M216.22 211.37v5" stroke="#c0392b" stroke-width="0.2"/>
+<path d="M81.28 213.87h5M83.78 211.37v5" stroke="#c0392b" stroke-width="0.2"/>
+<path d="M64.50 123.00h5M67.00 120.50v5" stroke="#c0392b" stroke-width="0.2"/>
+<path d="M81.28 62.13h5M83.78 59.63v5" stroke="#c0392b" stroke-width="0.2"/>
+<text x="150.00" y="32.00" font-size="3.2" text-anchor="middle" fill="#333" font-weight="bold">▲ 앞 (+Y)</text>
+<line x1="46.0" y1="139.0" x2="46.0" y2="252.0" stroke="#999" stroke-width="0.15"/><line x1="254.0" y1="139.0" x2="254.0" y2="252.0" stroke="#999" stroke-width="0.15"/>
+<line x1="46.0" y1="251.0" x2="254.0" y2="251.0" stroke="#555" stroke-width="0.25" marker-start="url(#ar)" marker-end="url(#ar)"/><text x="150.00" y="249.80" font-size="3.0" text-anchor="middle" fill="#333" font-weight="normal">208 (귀 끝 ~ 귀 끝)</text>
+<line x1="90.0" y1="183.0" x2="90.0" y2="244.0" stroke="#999" stroke-width="0.15"/><line x1="210.0" y1="183.0" x2="210.0" y2="244.0" stroke="#999" stroke-width="0.15"/>
+<line x1="90.0" y1="245.0" x2="210.0" y2="245.0" stroke="#555" stroke-width="0.25" marker-start="url(#ar)" marker-end="url(#ar)"/><text x="150.00" y="243.80" font-size="3.0" text-anchor="middle" fill="#333" font-weight="normal">120 (몸통 폭)</text>
+<line x1="115.0" y1="58.0" x2="37.0" y2="58.0" stroke="#999" stroke-width="0.15"/><line x1="115.0" y1="218.0" x2="37.0" y2="218.0" stroke="#999" stroke-width="0.15"/>
+<line x1="38.0" y1="58.0" x2="38.0" y2="218.0" stroke="#555" stroke-width="0.25" marker-start="url(#ar)" marker-end="url(#ar)"/><text x="36.5" y="138.0" font-size="3" text-anchor="middle" fill="#333" transform="rotate(-90 36.5 138.0)">160 (몸통 길이)</text>
+<line x1="76.0" y1="36.900000000000006" x2="29.0" y2="36.900000000000006" stroke="#999" stroke-width="0.15"/><line x1="76.0" y1="239.1" x2="29.0" y2="239.1" stroke="#999" stroke-width="0.15"/>
+<line x1="30.0" y1="36.900000000000006" x2="30.0" y2="239.1" stroke="#555" stroke-width="0.25" marker-start="url(#ar)" marker-end="url(#ar)"/><text x="28.5" y="138.0" font-size="3" text-anchor="middle" fill="#333" transform="rotate(-90 28.5 138.0)">202 (전체 길이)</text>
+<text x="262.00" y="40.00" font-size="3.6" text-anchor="start" fill="#222" font-weight="bold">범례</text>
+<circle cx="264" cy="46" r="1.6" fill="none" stroke="#c0392b" stroke-width="0.5"/>
+<text x="268.00" y="47.00" font-size="2.6" text-anchor="start" fill="#222" font-weight="normal">서보 장착 (컷아웃·탭 구멍·회전축)</text>
+<circle cx="264" cy="52" r="1.6" fill="none" stroke="#1f5fbf" stroke-width="0.5"/>
+<text x="268.00" y="53.00" font-size="2.6" text-anchor="start" fill="#222" font-weight="normal">판 연결 스탠드오프 M3</text>
+<circle cx="264" cy="58" r="1.6" fill="none" stroke="#1e8449" stroke-width="0.5"/>
+<text x="268.00" y="59.00" font-size="2.6" text-anchor="start" fill="#222" font-weight="normal">전자부품 장착 M3</text>
+<circle cx="264" cy="64" r="1.6" fill="none" stroke="#d35400" stroke-width="0.5"/>
+<text x="268.00" y="65.00" font-size="2.6" text-anchor="start" fill="#222" font-weight="normal">배선 구멍·스트랩 슬롯</text>
+<path d="M262 72h4M264 70v4" stroke="#c0392b" stroke-width="0.3"/>
+<text x="268.00" y="73.00" font-size="2.6" text-anchor="start" fill="#222" font-weight="normal">서보 출력축 중심 (몸통 관절 회전축)</text>
+<rect x="262" y="76" width="4" height="3" fill="none" stroke="#888" stroke-width="0.25" stroke-dasharray="1 0.6"/>
+<text x="268.00" y="79.00" font-size="2.6" text-anchor="start" fill="#222" font-weight="normal">부품 배치 영역 (참고, 가공 없음)</text>
+<text x="262.00" y="89.00" font-size="3.6" text-anchor="start" fill="#222" font-weight="bold">메모</text>
+<text x="262.00" y="94.00" font-size="2.5" text-anchor="start" fill="#333" font-weight="normal">· 모든 M3 구멍은 Ø3.2</text>
+<text x="262.00" y="99.00" font-size="2.5" text-anchor="start" fill="#333" font-weight="normal">· 다리 장착점 간격(앞-중간) 약 5cm</text>
+<text x="262.00" y="104.00" font-size="2.5" text-anchor="start" fill="#333" font-weight="normal">· 중간 다리는 중심에서 +15mm 앞</text>
+<text x="262.00" y="109.00" font-size="2.5" text-anchor="start" fill="#333" font-weight="normal">· 외곽 크기 208 × 202 → 출력판</text>
+<text x="262.00" y="114.00" font-size="2.5" text-anchor="start" fill="#333" font-weight="normal">  220 × 220 이상 필요</text>
+<text x="262.00" y="119.00" font-size="2.5" text-anchor="start" fill="#333" font-weight="normal">· 서보 치수는 MG996R 기준.</text>
+<text x="262.00" y="124.00" font-size="2.5" text-anchor="start" fill="#333" font-weight="normal">  실물 측정 후 컷아웃·탭 간격 확인</text>
+<text x="262.00" y="129.00" font-size="2.5" text-anchor="start" fill="#333" font-weight="normal">· 모서리는 CAD에서 R3 필렛 권장</text>
+<text x="262.00" y="134.00" font-size="2.5" text-anchor="start" fill="#333" font-weight="normal">· Ø8 구멍: 몸통 관절 보조 회전축</text>
+<text x="262.00" y="139.00" font-size="2.5" text-anchor="start" fill="#333" font-weight="normal">  (선택, U자 브래킷 + 베어링/부싱)</text>
+<text x="262.00" y="144.00" font-size="2.5" text-anchor="start" fill="#333" font-weight="normal">· 스탠드오프 높이 약 30mm</text>
+<text x="262.00" y="149.00" font-size="2.5" text-anchor="start" fill="#333" font-weight="normal">  (서보 실측 후 결정)</text>
+<text x="262.00" y="154.00" font-size="2.5" text-anchor="start" fill="#333" font-weight="normal">· 배터리는 벨크로 스트랩으로 고정</text>
+<text x="262.00" y="159.00" font-size="2.5" text-anchor="start" fill="#333" font-weight="normal">· 레귤레이터 구멍 40×30은 참고용,</text>
+<text x="262.00" y="164.00" font-size="2.5" text-anchor="start" fill="#333" font-weight="normal">  실물에 맞춰 수정</text>
+<text x="10.00" y="282.00" font-size="2.6" text-anchor="start" fill="#555" font-weight="normal">단위 mm · 원점 = 몸통 중심 · 판 두께 4mm 권장 · 축척 1:1 (A3 가로로 인쇄하면 실제 크기)</text>
+</svg>
