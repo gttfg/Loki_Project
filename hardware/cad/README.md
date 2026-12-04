@@ -82,4 +82,4 @@ DXF → CAD에서 돌출 → STL/3MF 저장 → 슬라이서 → 출력
 - 출력판이 220 × 220mm보다 작으면 판을 반으로 나눠 이음부를 만든다.
 - Tinkercad는 DXF를 못 읽는다. 가공선 전용 SVG가 필요하다.
 
-3D 프린팅 권장 설정은 [safety.md](../../docs/safety.md#3d-프린팅-설정-권장)에 있습니다.
+3D 프린팅 권장 설정은 [safety.md](../../docs/safety.md#3d-프린팅-설정-권장)에, 볼트·열 인서트 고정 방법은 [parts.md](../../docs/parts.md#4-볼트와-공구)에 있습니다.
