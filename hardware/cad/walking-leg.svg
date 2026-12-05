@@ -2,10 +2,10 @@
 <defs><marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 2L10 5L0 8z" fill="#555"/></marker></defs>
 <rect width="420" height="297" fill="white"/>
 <rect x="4" y="4" width="412" height="289" fill="none" stroke="#333" stroke-width="0.4"/>
-<text x="10.00" y="15.00" font-size="6" text-anchor="start" fill="#222" font-weight="bold">로키 다리 부품 도면 (초안)</text>
-<text x="10.00" y="22.00" font-size="3.0" text-anchor="start" fill="#555" font-weight="normal">보행 다리 6개 + 집게 다리 2개 공통 · 단위 mm · 축척 1:1 (A3 가로 100% 인쇄)</text>
+<text x="10.00" y="15.00" font-size="6" text-anchor="start" fill="#222" font-weight="bold">로키 보행 다리 도면 ×4 (v2)</text>
+<text x="10.00" y="22.00" font-size="3.0" text-anchor="start" fill="#555" font-weight="normal">중간 다리 2 + 뒷다리 2 · 갈고리 종아리 · 단위 mm · 1:1 (A3 가로 100% 인쇄)</text>
 <rect x="8" y="28" width="200" height="152" fill="none" stroke="#bbb" stroke-width="0.25"/>
-<text x="12.00" y="36.00" font-size="4.2" text-anchor="start" fill="#222" font-weight="bold">A. 몸통 관절 브래킷 ×8</text>
+<text x="12.00" y="36.00" font-size="4.2" text-anchor="start" fill="#222" font-weight="bold">A. 몸통 관절 브래킷 ×4</text>
 <text x="12.00" y="41.50" font-size="2.6" text-anchor="start" fill="#555" font-weight="normal">몸통 관절 서보 혼 ↔ 허벅지 서보. U자 팔 2개 + 세로 벽 + 서보 장착판을 한 덩어리로 출력</text>
 <text x="8.00" y="50.00" font-size="3" text-anchor="start" fill="#222" font-weight="bold">위에서 본 모습</text>
 <polygon points="15.00,95.00 69.00,95.00 69.00,65.00 15.00,65.00" fill="none" stroke="#111" stroke-width="0.45"/>
@@ -66,8 +66,8 @@
 <line x1="171.75" y1="154" x2="192.25" y2="154" stroke="#555" stroke-width="0.25" marker-start="url(#ar)" marker-end="url(#ar)"/>
 <text x="182.00" y="152.80" font-size="2.6" text-anchor="middle" fill="#333" font-weight="normal">20.5 (서보 창)</text>
 <rect x="212" y="28" width="200" height="78" fill="none" stroke="#bbb" stroke-width="0.25"/>
-<text x="216.00" y="36.00" font-size="4.2" text-anchor="start" fill="#222" font-weight="bold">B. 허벅지 ×8 (두께 5)</text>
-<text x="216.00" y="41.50" font-size="2.6" text-anchor="start" fill="#555" font-weight="normal">혼 쪽(0) ↔ 종아리 서보 몸체를 창에 끼우고 탭을 M3로 고정</text>
+<text x="216.00" y="36.00" font-size="4.2" text-anchor="start" fill="#222" font-weight="bold">B. 허벅지 ×4 (두께 5)</text>
+<text x="216.00" y="41.50" font-size="2.6" text-anchor="start" fill="#555" font-weight="normal">기존 도면과 같음 · 혼 쪽(0) ↔ 종아리 서보 몸체를 창에 끼우고 탭을 M3로 고정</text>
 <polygon points="240.00,57.00 238.04,57.13 236.12,57.51 234.26,58.14 232.50,59.01 230.87,60.10 229.39,61.39 228.10,62.87 227.01,64.50 226.14,66.26 225.51,68.12 225.13,70.04 225.00,72.00 225.13,73.96 225.51,75.88 226.14,77.74 227.01,79.50 228.10,81.13 229.39,82.61 230.87,83.90 232.50,84.99 234.26,85.86 236.12,86.49 238.04,86.87 240.00,87.00 314.40,87.00 314.40,57.00" fill="none" stroke="#111" stroke-width="0.45"/>
 <polygon points="263.90,82.25 305.40,82.25 305.40,61.75 263.90,61.75" fill="none" stroke="#c0392b" stroke-width="0.3"/>
 <circle cx="259.90" cy="77.00" r="1.60" fill="none" stroke="#c0392b" stroke-width="0.3"/>
@@ -95,34 +95,32 @@
 <line x1="321.4" y1="57" x2="321.4" y2="87" stroke="#555" stroke-width="0.25" marker-start="url(#ar)" marker-end="url(#ar)"/>
 <text x="320.09999999999997" y="72.0" font-size="2.6" text-anchor="middle" fill="#333" transform="rotate(-90 320.09999999999997 72.0)">30</text>
 <rect x="212" y="110" width="98" height="179" fill="none" stroke="#bbb" stroke-width="0.25"/>
-<text x="216.00" y="118.00" font-size="4.2" text-anchor="start" fill="#222" font-weight="bold">C. 종아리 ×8 (두께 6)</text>
-<text x="216.00" y="123.50" font-size="2.6" text-anchor="start" fill="#555" font-weight="normal">무릎 혼 ↔ 발끝 캡</text>
-<polygon points="270.00,146.00 269.88,144.17 269.52,142.38 268.93,140.64 268.12,139.00 267.11,137.48 265.90,136.10 264.52,134.89 263.00,133.88 261.36,133.07 259.62,132.48 257.83,132.12 256.00,132.00 254.17,132.12 252.38,132.48 250.64,133.07 249.00,133.88 247.48,134.89 246.10,136.10 244.89,137.48 243.88,139.00 243.07,140.64 242.48,142.38 242.12,144.17 242.00,146.00 242.00,154.00 250.00,220.00 250.00,234.00 262.00,234.00 262.00,220.00 270.00,154.00" fill="none" stroke="#111" stroke-width="0.45"/>
-<circle cx="256.00" cy="227.00" r="1.60" fill="none" stroke="#c0392b" stroke-width="0.3"/>
-<circle cx="256.00" cy="146.00" r="4.50" fill="none" stroke="#c0392b" stroke-width="0.3"/>
-<circle cx="260.95" cy="141.05" r="1.25" fill="none" stroke="#c0392b" stroke-width="0.3"/>
-<circle cx="251.05" cy="141.05" r="1.25" fill="none" stroke="#c0392b" stroke-width="0.3"/>
-<circle cx="251.05" cy="150.95" r="1.25" fill="none" stroke="#c0392b" stroke-width="0.3"/>
-<circle cx="260.95" cy="150.95" r="1.25" fill="none" stroke="#c0392b" stroke-width="0.3"/>
-<path d="M253 146h6M256 143v6" stroke="#c0392b" stroke-width="0.2"/>
-<polygon points="246.00,220.00 266.00,220.00 266.00,246.00 246.00,246.00" fill="none" stroke="#888" stroke-width="0.25" stroke-dasharray="1.5 1"/>
-<text x="268.00" y="238.00" font-size="2.4" text-anchor="start" fill="#777" font-weight="normal">발끝 캡</text>
-<line x1="256" y1="146" x2="232" y2="146" stroke="#aaa" stroke-width="0.15"/>
-<line x1="256" y1="234" x2="232" y2="234" stroke="#aaa" stroke-width="0.15"/>
-<line x1="232" y1="146" x2="232" y2="234" stroke="#555" stroke-width="0.25" marker-start="url(#ar)" marker-end="url(#ar)"/>
-<text x="230.7" y="190.0" font-size="2.6" text-anchor="middle" fill="#333" transform="rotate(-90 230.7 190.0)">88</text>
-<line x1="256" y1="146" x2="224" y2="146" stroke="#aaa" stroke-width="0.15"/>
-<line x1="256" y1="246" x2="224" y2="246" stroke="#aaa" stroke-width="0.15"/>
-<line x1="224" y1="146" x2="224" y2="246" stroke="#555" stroke-width="0.25" marker-start="url(#ar)" marker-end="url(#ar)"/>
-<text x="222.7" y="196.0" font-size="2.6" text-anchor="middle" fill="#333" transform="rotate(-90 222.7 196.0)">100 (캡 포함)</text>
-<line x1="250" y1="234" x2="250" y2="256" stroke="#aaa" stroke-width="0.15"/>
-<line x1="262" y1="234" x2="262" y2="256" stroke="#aaa" stroke-width="0.15"/>
-<line x1="250" y1="256" x2="262" y2="256" stroke="#555" stroke-width="0.25" marker-start="url(#ar)" marker-end="url(#ar)"/>
-<text x="256.00" y="254.80" font-size="2.6" text-anchor="middle" fill="#333" font-weight="normal">12</text>
-<text x="264.00" y="227.00" font-size="2.2" text-anchor="start" fill="#c0392b" font-weight="normal">Ø3.2 캡 고정</text>
+<text x="216.00" y="118.00" font-size="4.2" text-anchor="start" fill="#222" font-weight="bold">C. 갈고리 종아리 ×4 (두께 6)</text>
+<text x="216.00" y="123.50" font-size="2.6" text-anchor="start" fill="#555" font-weight="normal">끝이 몸통 쪽으로 25° 꺾임</text>
+<polygon points="284.00,144.00 283.88,142.17 283.52,140.38 282.93,138.64 282.12,137.00 281.11,135.48 279.90,134.10 278.52,132.89 277.00,131.88 275.36,131.07 273.62,130.48 271.83,130.12 270.00,130.00 268.17,130.12 266.38,130.48 264.64,131.07 263.00,131.88 261.48,132.89 260.10,134.10 258.89,135.48 257.88,137.00 257.07,138.64 256.48,140.38 256.12,142.17 256.00,144.00 256.00,152.00 260.91,191.98 253.39,215.41 247.48,228.10 258.35,233.17 264.27,220.49 279.09,196.02 284.00,152.00" fill="none" stroke="#111" stroke-width="0.45"/>
+<circle cx="255.87" cy="224.29" r="1.60" fill="none" stroke="#c0392b" stroke-width="0.3"/>
+<circle cx="270.00" cy="144.00" r="4.50" fill="none" stroke="#c0392b" stroke-width="0.3"/>
+<circle cx="274.95" cy="139.05" r="1.25" fill="none" stroke="#c0392b" stroke-width="0.3"/>
+<circle cx="265.05" cy="139.05" r="1.25" fill="none" stroke="#c0392b" stroke-width="0.3"/>
+<circle cx="265.05" cy="148.95" r="1.25" fill="none" stroke="#c0392b" stroke-width="0.3"/>
+<circle cx="274.95" cy="148.95" r="1.25" fill="none" stroke="#c0392b" stroke-width="0.3"/>
+<path d="M267 144h6M270 141v6" stroke="#c0392b" stroke-width="0.2"/>
+<polygon points="267.89,222.18 256.91,245.74 238.78,237.29 249.77,213.72" fill="none" stroke="#888" stroke-width="0.25" stroke-dasharray="1.5 1"/>
+<path d="M245.8435873178119 241.51458033061812h4M247.8435873178119 239.51458033061812v4" stroke="#c0392b" stroke-width="0.2"/>
+<line x1="270" y1="144" x2="247.8435873178119" y2="241.51458033061812" stroke="#1f5fbf" stroke-width="0.2" stroke-dasharray="2 1"/>
+<text x="220.00" y="166.00" font-size="2.3" text-anchor="start" fill="#1f5fbf" font-weight="normal">점선: 유효 길이 100</text>
+<text x="220.00" y="169.50" font-size="2.1" text-anchor="start" fill="#1f5fbf" font-weight="normal">(수직에서 12.8° 기움)</text>
+<line x1="270" y1="144" x2="292" y2="144" stroke="#aaa" stroke-width="0.15"/>
+<line x1="270" y1="194" x2="292" y2="194" stroke="#aaa" stroke-width="0.15"/>
+<line x1="292" y1="144" x2="292" y2="194" stroke="#555" stroke-width="0.25" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="290.7" y="169.0" font-size="2.6" text-anchor="middle" fill="#333" transform="rotate(-90 290.7 169.0)">50 (곧은 구간)</text>
+<text x="244.00" y="198.00" font-size="2.3" text-anchor="start" fill="#333" font-weight="normal">25° 꺾임</text>
+<text x="244.00" y="202.00" font-size="2.3" text-anchor="start" fill="#c0392b" font-weight="normal">← 몸통 쪽</text>
+<text x="244.00" y="247.51" font-size="2.2" text-anchor="start" fill="#555" font-weight="normal">판 끝까지 꺾인 구간 40.4</text>
+<text x="244.00" y="251.51" font-size="2.2" text-anchor="start" fill="#c0392b" font-weight="normal">캡 고정 Ø3.2: 판 끝에서 7</text>
 <rect x="314" y="110" width="98" height="179" fill="none" stroke="#bbb" stroke-width="0.25"/>
-<text x="318.00" y="118.00" font-size="4.2" text-anchor="start" fill="#222" font-weight="bold">D. 발끝 캡 ×8</text>
-<text x="318.00" y="123.50" font-size="2.6" text-anchor="start" fill="#555" font-weight="normal">TPU 출력 · 집게용 4개에 FSR 홈</text>
+<text x="318.00" y="118.00" font-size="4.2" text-anchor="start" fill="#222" font-weight="bold">D. 발끝 캡 ×4</text>
+<text x="318.00" y="123.50" font-size="2.6" text-anchor="start" fill="#555" font-weight="normal">TPU 95A · FSR 없음</text>
 <text x="318.00" y="138.00" font-size="3" text-anchor="start" fill="#222" font-weight="bold">옆에서 본 모습</text>
 <polygon points="342.00,160.00 362.00,160.00 362.00,178.00 361.91,179.31 361.66,180.59 361.24,181.83 360.66,183.00 359.93,184.09 359.07,185.07 358.09,185.93 357.00,186.66 355.83,187.24 354.59,187.66 353.31,187.91 352.00,188.00 350.69,187.91 349.41,187.66 348.17,187.24 347.00,186.66 345.91,185.93 344.93,185.07 344.07,184.09 343.34,183.00 342.76,181.83 342.34,180.59 342.09,179.31 342.00,178.00" fill="none" stroke="#111" stroke-width="0.45"/>
 <polygon points="345.80,160.00 358.20,160.00 358.20,174.00 345.80,174.00" fill="none" stroke="#888" stroke-width="0.3" stroke-dasharray="1.5 1"/>
@@ -136,22 +134,16 @@
 <line x1="362" y1="188" x2="368" y2="188" stroke="#aaa" stroke-width="0.15"/>
 <line x1="368" y1="160" x2="368" y2="188" stroke="#555" stroke-width="0.25" marker-start="url(#ar)" marker-end="url(#ar)"/>
 <text x="366.7" y="174.0" font-size="2.6" text-anchor="middle" fill="#333" transform="rotate(-90 366.7 174.0)">28</text>
-<text x="318.00" y="202.00" font-size="3" text-anchor="start" fill="#222" font-weight="bold">집는 면에서 본 모습 (20×28)</text>
-<polygon points="342.00,232.00 362.00,232.00 362.00,250.00 361.91,251.31 361.66,252.59 361.24,253.83 360.66,255.00 359.93,256.09 359.07,257.07 358.09,257.93 357.00,258.66 355.83,259.24 354.59,259.66 353.31,259.91 352.00,260.00 350.69,259.91 349.41,259.66 348.17,259.24 347.00,258.66 345.91,257.93 344.93,257.07 344.07,256.09 343.34,255.00 342.76,253.83 342.34,252.59 342.09,251.31 342.00,250.00" fill="none" stroke="#111" stroke-width="0.45"/>
-<circle cx="352.00" cy="244.00" r="9.50" fill="none" stroke="#d35400" stroke-width="0.35"/>
-<circle cx="352.00" cy="244.00" r="6.35" fill="none" stroke="#d35400" stroke-width="0.2" stroke-dasharray="1 0.8"/>
-<polygon points="348.25,234.50 355.75,234.50 355.75,228.00 348.25,228.00" fill="none" stroke="#d35400" stroke-width="0.3"/>
-<text x="352.00" y="224.00" font-size="2.2" text-anchor="middle" fill="#d35400" font-weight="normal">FSR 꼬리 홈 7.5폭</text>
-<text x="318.00" y="266.00" font-size="2.3" text-anchor="start" fill="#d35400" font-weight="normal">Ø19 깊이 0.6: FSR 원판 자리</text>
-<text x="318.00" y="271.00" font-size="2.3" text-anchor="start" fill="#d35400" font-weight="normal">점선 Ø12.7: 감지 영역</text>
-<text x="318.00" y="276.00" font-size="2.3" text-anchor="start" fill="#d35400" font-weight="normal">그 위에 TPU 패드 Ø20×2 + 돌기</text>
+<text x="318.00" y="202.00" font-size="3" text-anchor="start" fill="#222" font-weight="bold">FSR 홈 없음</text>
+<text x="318.00" y="210.00" font-size="2.4" text-anchor="start" fill="#555" font-weight="normal">속은 채움 30% 이상, 바닥은 둥글게</text>
+<text x="318.00" y="215.00" font-size="2.4" text-anchor="start" fill="#555" font-weight="normal">그대로 TPU 95A로 출력하면 됩니다.</text>
 <text x="12.00" y="190.00" font-size="3.6" text-anchor="start" fill="#222" font-weight="bold">메모</text>
-<text x="12.00" y="198.00" font-size="2.6" text-anchor="start" fill="#333" font-weight="normal">· 서보 치수는 MG996R·DSS-M15S 표준 크기 기준입니다. 부품이 도착하면 몸체(40.7×19.7), 탭 간격(49.5×10), 축 위치를 실측해서 맞추세요.</text>
-<text x="12.00" y="204.00" font-size="2.6" text-anchor="start" fill="#333" font-weight="normal">· 혼 구멍은 25T 알루미늄 원형 혼 기준(가운데 Ø9 + M2.5 4개, 볼트 원 Ø14)입니다. 가지고 있는 혼에 맞춰 수정하세요.</text>
-<text x="12.00" y="210.00" font-size="2.6" text-anchor="start" fill="#333" font-weight="normal">· 몸통 관절 브래킷의 높이 54는 위판 4 + 스탠드오프 30 + 아래판 4 + 혼 높이 기준입니다. 스탠드오프 높이를 바꾸면 함께 바꾸세요.</text>
-<text x="12.00" y="216.00" font-size="2.6" text-anchor="start" fill="#333" font-weight="normal">· 출력: 브래킷·허벅지·종아리는 PETG, 벽 4줄, 채움 40%. 판 모양 부품은 넓은 면을 바닥에 눕혀 출력합니다.</text>
-<text x="12.00" y="222.00" font-size="2.6" text-anchor="start" fill="#333" font-weight="normal">· 발끝 캡은 TPU(95A)로 출력합니다. FSR 홈은 집게로 쓰는 4개(앞다리 2, 집게 다리 2)에만 있으면 됩니다.</text>
-<text x="12.00" y="228.00" font-size="2.6" text-anchor="start" fill="#333" font-weight="normal">· 수량 8 = 보행 다리 6 + 집게 다리 2. 출력 실패에 대비해 허벅지·종아리는 1개씩 더 뽑아 두세요.</text>
-<text x="12.00" y="234.00" font-size="2.6" text-anchor="start" fill="#333" font-weight="normal">· 집게 다리 2개의 몸통 관절 서보를 위판에 세우는 받침대는 별도 도면으로 그릴 예정입니다.</text>
-<text x="12.00" y="287.00" font-size="2.4" text-anchor="start" fill="#777" font-weight="normal">초안 · 2026-12-03 · 각 부품의 상세 3D 모델링 전 기준 치수용</text>
+<text x="12.00" y="198.00" font-size="2.6" text-anchor="start" fill="#333" font-weight="normal">· 중간 다리 허벅지 2개는 DS3218(270°, 20kg), 나머지 관절은 MG996R입니다. 몸통 관절 브래킷은 앞다리와 같습니다.</text>
+<text x="12.00" y="204.00" font-size="2.6" text-anchor="start" fill="#333" font-weight="normal">· 종아리는 무릎에서 50 곧게 내려간 뒤 몸통 쪽으로 25° 꺾입니다. 무릎 → 캡 끝 직선거리는 100로 기존과 같습니다.</text>
+<text x="12.00" y="210.00" font-size="2.6" text-anchor="start" fill="#333" font-weight="normal">· IK에서는 종아리 길이 100, 각도 보정 12.8°(몸통 쪽)를 넣으면 됩니다. 발끝이 땅에 거의 수직으로 닿습니다.</text>
+<text x="12.00" y="216.00" font-size="2.6" text-anchor="start" fill="#333" font-weight="normal">· 꺾이는 방향(← 몸통 쪽)이 바뀌지 않게, 왼쪽·오른쪽 다리는 종아리를 뒤집어서 조립합니다(같은 부품 4개).</text>
+<text x="12.00" y="222.00" font-size="2.6" text-anchor="start" fill="#333" font-weight="normal">· 기존 'Loki leg parts.svg'의 종아리(곧은 테이퍼)는 이 도면으로 바뀝니다. 허벅지·브래킷·캡은 같습니다.</text>
+<text x="12.00" y="228.00" font-size="2.6" text-anchor="start" fill="#333" font-weight="normal">· 서보·혼 치수는 표준 크기 기준이므로 부품이 오면 실측해서 맞추세요.</text>
+<text x="12.00" y="234.00" font-size="2.6" text-anchor="start" fill="#333" font-weight="normal">· 출력: PETG, 벽 4줄, 채움 40%, 넓은 면을 바닥에 눕혀 출력. 예비로 종아리 1개를 더 뽑아 두세요.</text>
+<text x="12.00" y="290.00" font-size="2.4" text-anchor="start" fill="#777" font-weight="normal">v2 · 2026-12-05 · 8개 다리 보행 + 앞다리 직선 종아리 반영 · 상세 3D 모델링 전 기준 치수용</text>
 </svg>
