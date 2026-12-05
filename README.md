@@ -37,7 +37,7 @@ Loki는 몸통 아래쪽 다리 6개와 위판 앞쪽의 위 다리 2개, 총 8�
 | --- | --- | --- | --- | --- |
 | DAY-1 | 2026-12-03 | 아이디어 확립, 전체 계획 수립, 부품 구매 리스트, 몸통·다리 도면 초안 | [DAY-01](./docs/journal/DAY-01_2026-12-03.md) | [velog #1](https://velog.io/@gttfg18210/%EB%A1%9C%ED%82%A4-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-1-%EB%8B%A4%EB%A6%AC-8%EA%B0%9C%EB%A1%9C-%EA%B1%B7%EA%B3%A0-%EC%A7%91%EB%8A%94-%EB%A1%9C%EB%B4%87-%EC%84%A4%EA%B3%84%EB%B6%80%ED%84%B0-%EC%A0%95%ED%95%98%EA%B8%B0) |
 | DAY-2 | 2026-12-04 | 1~2단계 부품 구매(86,157원), 서보 DS3218로 변경, 범위·일정 확정(19주), Wi-Fi 조작 결정, AI 공동 개발용 저장소 세팅, 이슈·마일스톤 생성 | [DAY-02](./docs/journal/DAY-02_2026-12-04.md) | [velog DAY-2](https://velog.io/@gttfg18210/%EB%A1%9C%ED%82%A4-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-DAY-2-%EC%95%8C%EB%A6%AC%EB%A1%9C-%EA%B0%88%EC%95%84%ED%83%80%EA%B3%A0-%EC%B2%AB-%EC%A3%BC%EB%AC%B8-%EB%84%A3%EA%B8%B0) |
-| DAY-3 | 2026-12-05 | 8족 4+4 교대 보행으로 변경, MG996R 줄자 실측, 다리 3종·위 다리 받침 도면 v2, 시험 조각 도면 | [DAY-03](./docs/journal/DAY-03_2026-12-05.md) | – |
+| DAY-3 | 2026-12-05 | 8족 4+4 교대 보행으로 변경, MG996R 줄자 실측, 다리 3종·위 다리 받침 도면 v2, 시험 조각 도면 | [DAY-03](./docs/journal/DAY-03_2026-12-05.md) | [velog DAY-3](https://velog.io/@gttfg18210/%EB%A1%9C%ED%82%A4-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-DAY-3-%EB%8B%A4%EB%A6%AC-8%EA%B0%9C%EB%A1%9C-%EB%8B%A4-%EA%B1%B7%EA%B8%B0%EB%A1%9C-%ED%96%88%EB%8B%A4) |
 
 전체 기록 목록은 [docs/journal](./docs/journal/README.md)에서 확인할 수 있습니다.
 
