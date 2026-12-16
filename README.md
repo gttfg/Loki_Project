@@ -39,6 +39,7 @@ Loki는 몸통 아래쪽 다리 6개와 위판 앞쪽의 위 다리 2개, 총 8�
 | DAY-2 | 2026-12-04 | 1~2단계 부품 구매(86,157원), 서보 DS3218로 변경, 범위·일정 확정(19주), Wi-Fi 조작 결정, AI 공동 개발용 저장소 세팅, 이슈·마일스톤 생성 | [DAY-02](./docs/journal/DAY-02_2026-12-04.md) | [velog DAY-2](https://velog.io/@gttfg18210/%EB%A1%9C%ED%82%A4-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-DAY-2-%EC%95%8C%EB%A6%AC%EB%A1%9C-%EA%B0%88%EC%95%84%ED%83%80%EA%B3%A0-%EC%B2%AB-%EC%A3%BC%EB%AC%B8-%EB%84%A3%EA%B8%B0) |
 | DAY-3 | 2026-12-05 | 8족 4+4 교대 보행으로 변경, MG996R 줄자 실측, 다리 3종·위 다리 받침 도면 v2, 시험 조각 도면 | [DAY-03](./docs/journal/DAY-03_2026-12-05.md) | [velog DAY-3](https://velog.io/@gttfg18210/%EB%A1%9C%ED%82%A4-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-DAY-3-%EB%8B%A4%EB%A6%AC-8%EA%B0%9C%EB%A1%9C-%EB%8B%A4-%EA%B1%B7%EA%B8%B0%EB%A1%9C-%ED%96%88%EB%8B%A4) |
 | DAY-14 | 2026-12-16 | 알리 1차 부품 도착 확인(불량 없음), 배터리·충전기·공구 구매(111,720원), 3D 출력을 업체에 맡기기로 하고 필라멘트 구매 취소 | [DAY-14](./docs/journal/DAY-14_2026-12-16.md) | [velog DAY-14](https://velog.io/@gttfg18210/%EB%A1%9C%ED%82%A4-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-DAY-14-%EB%B6%80%ED%92%88-%EC%83%81%EC%9E%90%EB%A5%BC-%EC%97%B4%EC%97%88%EB%8B%A4) |
+| DAY-15 | 2026-12-17 | PlatformIO 펌웨어 프로젝트 생성, ESP32 첫 업로드(D2 LED 깜빡임, 시리얼 115200 출력), CI 펌웨어 빌드 켬 | [DAY-15](./docs/journal/DAY-15_2026-12-17.md) | |
 
 전체 기록 목록은 [docs/journal](./docs/journal/README.md)에서 확인할 수 있습니다.
 
@@ -191,6 +192,18 @@ Loki는 몸통 아래쪽 다리 6개와 위판 앞쪽의 위 다리 2개, 총 8�
 | (없음) `docs/meetings/` | 혼자 하는 프로젝트라 외부 미팅이 없음 | — |
 | (없음) `docs/tasks.md` | 할 일은 GitHub 이슈로 관리 | — |
 
+### 펌웨어 빌드·업로드
+
+`firmware/`는 PlatformIO 프로젝트입니다 (ESP32 `esp32dev`, `espressif32@9.0.0`). VS Code에 PlatformIO 확장을 설치한 뒤 PlatformIO 터미널에서 실행합니다.
+
+```
+pio run -d firmware                 # 빌드
+pio run -d firmware -t upload       # ESP32에 업로드 (USB 연결)
+pio device monitor -b 115200        # 시리얼 모니터
+```
+
+업로드가 "Connecting..."에서 멈추면 보드의 BOOT 버튼을 누르고 있습니다.
+
 ### 문서 검사
 
 `python tools/check_docs.py`
@@ -220,7 +233,7 @@ Loki_Project/
 │   ├── cad/                # 3D 프린터 도안 (DXF, SVG)
 │   ├── circuit/            # 회로 구성도 (작성 예정)
 │   └── parts/              # 부품 계산표
-├── firmware/               # ESP32 PlatformIO 프로젝트 (작성 예정)
+├── firmware/               # ESP32 PlatformIO 프로젝트
 ├── tools/                  # 문서 검사 스크립트
 ├── images/                 # 사진과 캡처
 └── .github/                # 이슈·PR 템플릿, CI
