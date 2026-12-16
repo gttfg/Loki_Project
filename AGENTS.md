@@ -37,13 +37,15 @@ Claude, Codex, Antigravity 등 모든 AI 도구가 이 파일 하나를 규칙�
 python tools/check_docs.py      # 문서 링크, AGENTS.md 줄 수 검사 (CI와 같음)
 ```
 
-펌웨어는 `firmware/`에 PlatformIO 프로젝트로 만든다. 프로젝트가 생기면 아래 명령을 이 절에 확정한다.
+펌웨어는 `firmware/`의 PlatformIO 프로젝트다 (보드 `esp32dev`, 플랫폼 `espressif32@9.0.0`). CI도 같은 빌드를 돌린다.
 
 ```
 pio run -d firmware                 # 빌드
 pio run -d firmware -t upload       # ESP32에 업로드 (보드 연결 필요)
 pio device monitor -b 115200        # 시리얼 모니터
 ```
+
+- `pio`가 PATH에 없으면 VS Code PlatformIO 터미널에서 실행하거나 `~/.platformio/penv/Scripts/pio.exe`를 쓴다.
 
 - 업로드·실제 구동은 사용자의 보드에서만 확인할 수 있다. 빌드만 했으면 "빌드만 확인, 실기 미확인"으로 보고한다.
 
